@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">HA Calling0.3</string>
+    <string name="nav_keypad">Keypad</string>
+    <string name="nav_recents">Recents</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_sip">SIP &amp; Setup</string>
+
+    <string name="default_dialer_active">HA Calling0.3 is your Default Phone App</string>
+    <string name="default_dialer_prompt_title">Set as Default Phone App</string>
+    <string name="default_dialer_prompt_desc">Handle incoming &amp; outgoing SIM 1, SIM 2, and SIP calls in one dialer.</string>
+    <string name="action_set_default">Set Default</string>
+
+    <string name="select_calling_line">Select Calling Line</string>
+    <string name="line_sim_1">SIM 1</string>
+    <string name="line_sim_2">SIM 2</string>
+    <string name="line_sip_calling">SIP Calling</string>
+    <string name="sip_not_configured">No SIP account logged in — Tap to sign in</string>
+
+    <string name="action_call">Call</string>
+    <string name="action_answer">Answer</string>
+    <string name="action_decline">Decline</string>
+    <string name="action_end_call">End Call</string>
+    <string name="action_mute">Mute</string>
+    <string name="action_unmute">Unmute</string>
+    <string name="action_speaker">Speaker</string>
+    <string name="action_keypad">Keypad</string>
+    <string name="action_hold">Hold</string>
+    <string name="action_resume">Resume</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "HA Calling0.3",
+  "description": "Default Android phone dialer with Dual-SIM (SIM 1 / SIM 2) and SIP VoIP calling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
